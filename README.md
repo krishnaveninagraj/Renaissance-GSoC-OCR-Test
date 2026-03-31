@@ -13,3 +13,8 @@ This repository contains my solution for the Renaissance Project OCR Evaluation 
 - `RenAIssance_Evaluation_Test.ipynb`: Full documented source code.
 - `my_gsoc_results.zip`: Batch transcriptions for all 10+ test sources.
 - `GSoC_Final_Refined_Submission.txt`: Refined text output showing spelling correction logic.
+  
+ ### 💡 How to Run
+1. Open the `.ipynb` file in Google Colab.
+2. Upload your PDF sources to the sidebar.
+3. Run all cells sequentially.
